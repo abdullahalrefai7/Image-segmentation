@@ -41,17 +41,6 @@ https://github.com/user-attachments/assets/7e8a9fb9-a266-4668-8146-ad832e20f024
 
 https://github.com/user-attachments/assets/9479ae25-6297-48bf-ab7e-a99cd97d03a9
 
-## Pipeline
-
-```mermaid
-flowchart LR
-    A[Image / Video frame] --> B[YOLOv8n-seg]
-    B --> C[Instance masks]
-    C --> D[Resize and threshold at 0.5]
-    D --> E[Red overlay and contours]
-    E --> F[Annotated output]
-```
-
 ## Results
 
 Validation metrics of the `best.pt` checkpoint, as recorded in [`Train.ipynb`](Train.ipynb):
