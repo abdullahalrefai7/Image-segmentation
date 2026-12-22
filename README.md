@@ -157,22 +157,3 @@ Google Drive/
 └── sample_video.mp4     # Sample road video
 ```
 
-## Limitations
-
-- Label class IDs do not match `config.yaml`, so part of the data is left out of training and evaluation.
-- There is no separate test set; reported metrics come from the validation split.
-- Accuracy may vary with lighting, camera angle and road surface.
-- Masks show the visible pothole area only; depth and physical size are not measured.
-- This is an educational project, not a certified road-inspection tool.
-
-## Roadmap
-
-- [ ] Audit class labels, fix `config.yaml`, then retrain and re-evaluate
-- [ ] Verify the unlabeled training images
-- [ ] Add command-line arguments for model and input paths
-- [ ] Export annotated video with OpenCV `VideoWriter`
-- [ ] Evaluate on an independent test set
-
-## License
-
-No license has been added to this repository yet. The dataset is subject to its own license terms.
