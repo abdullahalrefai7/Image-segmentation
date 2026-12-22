@@ -315,8 +315,6 @@ Do not estimate or invent metrics. Include the evaluation split and the exact ru
 
 ## 📄 License
 
-No project license has been confirmed in the reviewed repository. Add a `LICENSE` file before granting reuse or redistribution permissions. Also verify the dataset license separately; a project license does not automatically cover third-party data or pretrained model weights.
-
 ---
 
 <div align="center">
