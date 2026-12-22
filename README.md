@@ -37,9 +37,9 @@ This project trains a **YOLOv8n-seg** model to find potholes in road imagery and
 
 ## Demo
 
-https://github.com/user-attachments/assets/7e8a9fb9-a266-4668-8146-ad832e20f024
 
-https://github.com/user-attachments/assets/9479ae25-6297-48bf-ab7e-a99cd97d03a9
+
+
 
 ## Results
 
