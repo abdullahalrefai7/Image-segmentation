@@ -43,7 +43,7 @@ https://github.com/user-attachments/assets/623fe835-c6cc-41c5-a2ba-2f1a3aeab6dc
 
 Video:
 
-https://github.com/user-attachments/assets/9479ae25-6297-48bf-ab7e-a99cd97d03a9
+https://github.com/user-attachments/assets/35efa195-5242-4028-945a-3821b4a4d08a
 
 ## Results
 
